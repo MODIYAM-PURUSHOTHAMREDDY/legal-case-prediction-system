@@ -1,0 +1,11 @@
+case_text,outcome
+The defendant is guilty and judgment is in favor of plaintiff,WIN
+The accused is acquitted due to lack of evidence,LOSE
+Court passed judgment supporting the plaintiff,WIN
+Appeal rejected and defendant found guilty,WIN
+Case dismissed and accused acquitted,LOSE
+Judgment passed against defendant,WIN
+Court ruled in favor of defendant,LOSE
+Plaintiff lost the case,LOSE
+Defendant won the appeal,LOSE
+Accused is guilty,WIN
